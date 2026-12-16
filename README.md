@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Yaoyun Lu (Alan)
 
-<!--
-**yy-Lu-Alan/yy-Lu-Alan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Statistics undergraduate (Data Science track) at **UC Davis**, interested in **statistical machine learning and LLM safety and trustworthiness**.
 
-Here are some ideas to get you started:
+Looking for **Summer 2027 research opportunities** in statistics, machine learning, or data science.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Tools and methods
+
+- **Languages:** R, SQL, Python
+- **R:** tidyverse, ggplot2, gbm, randomForest, pROC, terra, XML (web scraping)
+- **Python:** PyTorch, scikit-learn, pandas, Numpy, seaborn
+- **Statistical methods:** time series (ARMA, forecasting, residual diagnostics), regression and model selection, classification with imbalanced data, time-aware cross-validation, resampling (bootstrap, permutation tests)
+- **Deep Learning:** GRU, Transformer, adaptive routing, GPU-accelerated training (CUDA, MPS)
+- **Data:** SQLite multi-table queries, web scraping with XPath, nested JSON APIs
+
+### Contact
+
+- Email: alanluyyy@gmail.com
