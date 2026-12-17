@@ -1,6 +1,6 @@
 # Hi, I'm Yaoyun Lu (Alan)
 
-Statistics-Data Science Track undergraduate student at **UC Davis**, interested in **statistical machine learning and LLM safety and trustworthiness**.
+Statistics-Data Science Track undergraduate student at **UC Davis**, interested in **statistical machine learning, LLM safety and trustworthiness, and non-parametric statistics**.
 
 Looking for **Summer 2027 research opportunities** in statistics, machine learning, or data science.
 
